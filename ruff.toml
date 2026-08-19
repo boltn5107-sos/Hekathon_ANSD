@@ -1,0 +1,42 @@
+target-version = "py312"
+line-length = 120
+src = ["."]
+exclude = [
+    ".venv",
+    ".git",
+    "__pycache__",
+    ".ipynb_checkpoints",
+    "build",
+    "dist",
+    "*.ipynb",
+]
+
+[lint]
+select = [
+    "E",    # pycodestyle errors
+    "W",    # pycodestyle warnings
+    "F",    # pyflakes
+    "I",    # isort
+    "N",    # pep8-naming
+    "UP",   # pyupgrade
+    "B",    # flake8-bugbear
+    "SIM",  # flake8-simplify
+]
+ignore = [
+    "E501",   # line too long (handled by formatter)
+    "B008",   # function call in default argument (Streamlit pattern)
+    "B017",   # assert Exception (test pattern)
+    "B905",   # zip without strict= (not needed here)
+    "N802",   # function name should be lowercase
+    "N803",   # argument name should be lowercase
+    "UP007",  # use X | Y for union types
+    "W293",   # whitespace in CSS markdown strings
+]
+
+[lint.isort]
+known-first-party = ["data_utils", "llm_utils", "viz_utils", "sandbox"]
+
+[format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"

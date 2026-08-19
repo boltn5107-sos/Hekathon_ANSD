@@ -1,0 +1,629 @@
+# Cahier des charges professionnel — **SunuData IA**
+
+## 1. Présentation du projet
+
+**SunuData IA** est une plateforme numérique intelligente de **valorisation, exploration, visualisation et analyse des données statistiques publiques**, principalement issues de l’ANSD.
+
+La solution sera développée en **Python**, avec **Streamlit comme interface principale**, et intégrera des outils de Data Science, de cartographie et d’intelligence artificielle.
+
+L’objectif est de transformer des données statistiques parfois complexes en **informations compréhensibles, vérifiables et utiles à la prise de décision**.
+
+---
+
+# 2. Problématique
+
+Le Sénégal dispose d’un volume important de données statistiques publiques. Cependant, leur exploitation peut rester difficile pour :
+
+* les citoyens ;
+* les étudiants et chercheurs ;
+* les entreprises ;
+* les entrepreneurs ;
+* les collectivités ;
+* les décideurs.
+
+Les utilisateurs ont besoin d’un outil permettant de passer simplement de :
+
+**Données → Analyse → Visualisation → Compréhension → Décision.**
+
+---
+
+# 3. Vision
+
+SunuData IA ambitionne de devenir une **couche intelligente de valorisation des données statistiques du Sénégal**, capable de rendre les données plus accessibles tout en garantissant leur **fiabilité, traçabilité et reproductibilité**.
+
+---
+
+# 4. Objectifs
+
+## 4.1 Objectif général
+
+Développer une plateforme permettant d’explorer, analyser, visualiser et interpréter les données statistiques publiques grâce à la Data Science et à l’IA.
+
+## 4.2 Objectifs spécifiques
+
+* Faciliter l’accès aux données statistiques.
+* Améliorer la culture statistique.
+* Automatiser certaines analyses.
+* Produire des visualisations interactives.
+* Faciliter la comparaison entre territoires.
+* Exploiter les données géographiques.
+* Permettre l’interrogation en langage naturel.
+* Générer des rapports statistiques.
+* Encourager la réutilisation des données ouvertes.
+* Créer une base technologique extensible pour de futures applications.
+
+---
+
+# 5. Utilisateurs cibles
+
+### Citoyens
+
+Comprendre les statistiques de leur territoire.
+
+### Étudiants et chercheurs
+
+Explorer et analyser les données pour leurs travaux.
+
+### Entreprises et entrepreneurs
+
+Identifier des tendances et opportunités à partir des données.
+
+### Collectivités territoriales
+
+Suivre les indicateurs de leur territoire.
+
+### Décideurs
+
+Disposer d’informations synthétiques pour orienter leurs décisions.
+
+---
+
+# 6. Fonctionnalités principales
+
+## 6.1 Data Explorer
+
+Permettre à l’utilisateur de :
+
+* rechercher un jeu de données ;
+* sélectionner des indicateurs ;
+* filtrer par période ;
+* filtrer par territoire ;
+* consulter les données sous forme de tableau ;
+* télécharger les données autorisées.
+
+---
+
+## 6.2 Visualisation intelligente
+
+SunuData doit proposer automatiquement des visualisations adaptées aux données :
+
+* courbes ;
+* histogrammes ;
+* diagrammes ;
+* graphiques comparatifs ;
+* KPI ;
+* cartes interactives.
+
+Exemple :
+
+> Évolution de la population des régions du Sénégal sur une période donnée.
+
+---
+
+# 7. Cartographie interactive
+
+Une carte interactive du Sénégal permettra de visualiser les indicateurs disponibles par territoire.
+
+Navigation possible :
+
+**Sénégal → Région → Département → Commune**
+
+selon le niveau géographique disponible dans les données.
+
+L'utilisateur pourra sélectionner un indicateur et visualiser sa répartition géographique.
+
+---
+
+# 8. Assistant SunuData IA
+
+L'utilisateur pourra poser une question en langage naturel.
+
+Exemple :
+
+> « Quelle région possède la plus forte croissance démographique ? »
+
+Le système devra :
+
+1. comprendre la question ;
+2. identifier les données nécessaires ;
+3. récupérer les données pertinentes ;
+4. effectuer les calculs nécessaires ;
+5. vérifier les résultats ;
+6. générer une explication ;
+7. afficher les sources utilisées.
+
+### Principe fondamental
+
+**L'IA ne doit jamais inventer une statistique.**
+
+Lorsqu'une information n'est pas disponible :
+
+> « Les données disponibles ne permettent pas de répondre à cette question. »
+
+---
+
+# 9. Analyse territoriale
+
+L'utilisateur pourra sélectionner un territoire et obtenir automatiquement une **fiche statistique territoriale**.
+
+Exemple :
+
+### Dakar
+
+* Population
+* Démographie
+* Emploi
+* Éducation
+* Santé
+* Économie
+* Autres indicateurs disponibles
+
+La fiche présentera également :
+
+* tendances ;
+* évolutions ;
+* comparaisons ;
+* graphiques ;
+* carte ;
+* sources.
+
+---
+
+# 10. Comparateur territorial
+
+Permettre de comparer deux ou plusieurs territoires.
+
+Exemple :
+
+**Dakar vs Thiès**
+
+Le système présente :
+
+* indicateurs ;
+* écarts ;
+* évolutions ;
+* graphiques ;
+* interprétation.
+
+---
+
+# 11. Générateur de rapports
+
+L'utilisateur pourra générer automatiquement un rapport à partir des analyses réalisées.
+
+Le rapport pourra contenir :
+
+* titre ;
+* période ;
+* territoire ;
+* indicateurs ;
+* graphiques ;
+* cartes ;
+* analyse ;
+* sources ;
+* date de génération.
+
+Formats envisagés :
+
+* PDF ;
+* Excel ;
+* CSV.
+
+---
+
+# 12. Sources de données
+
+Les principales sources seront :
+
+* **ANSD**
+* **ANADS**
+* **Open Data Sénégal**
+* **Stats Sénégal**
+* autres sources publiques autorisées.
+
+La plateforme devra conserver les métadonnées associées aux données.
+
+---
+
+# 13. Gouvernance et qualité des données
+
+C'est un élément central de SunuData IA.
+
+Chaque donnée devra être associée autant que possible à :
+
+```text
+Source
+   ↓
+Jeu de données
+   ↓
+Variable
+   ↓
+Période
+   ↓
+Territoire
+   ↓
+Transformation
+   ↓
+Résultat
+```
+
+Le système devra contrôler :
+
+* valeurs manquantes ;
+* doublons ;
+* types de données ;
+* incohérences ;
+* valeurs aberrantes ;
+* fraîcheur des données ;
+* complétude.
+
+Un indicateur de qualité pourra être affiché :
+
+**Data Quality Score : 94 %**
+
+---
+
+# 14. Traçabilité
+
+Toute statistique affichée par SunuData doit pouvoir être reliée à sa source.
+
+Pour chaque résultat important, conserver :
+
+* source ;
+* nom du dataset ;
+* version ;
+* période ;
+* variables utilisées ;
+* filtres ;
+* méthode de calcul.
+
+Cela permet de rendre les résultats **auditables et reproductibles**.
+
+---
+
+# 15. Architecture technique
+
+```text
+                  SOURCES DE DONNÉES
+                         │
+            ┌────────────┴────────────┐
+            │                         │
+          ANSD                 Sources externes
+            │                         │
+            └────────────┬────────────┘
+                         ↓
+                 DATA INGESTION
+                         ↓
+                 DATA VALIDATION
+                         ↓
+                 DATA CLEANING
+                         ↓
+                 DATA PROCESSING
+                         ↓
+              ┌──────────┴──────────┐
+              ↓                     ↓
+       ANALYSE STATISTIQUE       IA / RAG
+              │                     │
+              └──────────┬──────────┘
+                         ↓
+                  STREAMLIT
+                         ↓
+        ┌────────────────┼────────────────┐
+        ↓                ↓                ↓
+    Dashboard         Cartes          Assistant IA
+```
+
+---
+
+# 16. Technologies
+
+## Backend / Data
+
+* Python
+* Pandas
+* NumPy
+* Scikit-learn
+
+## Interface
+
+* **Streamlit**
+
+## Visualisation
+
+* Plotly
+* PyDeck
+* éventuellement Folium
+
+## Géospatial
+
+* GeoPandas
+* GeoJSON
+
+## IA
+
+* LLM
+* RAG
+* moteur de recherche dans les données
+* génération contrôlée de réponses
+
+## Stockage
+
+Pour le MVP :
+
+* CSV
+* Excel
+* Parquet
+
+Évolution :
+
+* PostgreSQL
+* PostGIS
+
+## Déploiement
+
+* Git
+* GitHub
+* Docker
+* éventuellement CI/CD
+
+---
+
+# 17. Architecture logicielle
+
+Le projet devra être modulaire :
+
+```text
+SunuData/
+│
+├── app/
+│   ├── main.py
+│   ├── pages/
+│   └── components/
+│
+├── src/
+│   ├── ingestion/
+│   ├── cleaning/
+│   ├── validation/
+│   ├── analysis/
+│   ├── visualization/
+│   ├── geospatial/
+│   └── ai/
+│
+├── data/
+│   ├── raw/
+│   ├── processed/
+│   └── schemas/
+│
+├── tests/
+│
+├── config/
+│
+├── docs/
+│
+├── .env.example
+├── requirements.txt
+├── Dockerfile
+└── README.md
+```
+
+---
+
+# 18. Sécurité
+
+Le projet devra appliquer de bonnes pratiques de sécurité :
+
+* aucune clé API dans le code source ;
+* utilisation de variables d'environnement ;
+* validation des fichiers importés ;
+* validation des entrées utilisateur ;
+* protection contre les injections ;
+* limitation des requêtes ;
+* gestion contrôlée des erreurs ;
+* logs sécurisés ;
+* absence de données sensibles dans les logs ;
+* gestion des dépendances ;
+* principe du moindre privilège.
+
+---
+
+# 19. Règles fondamentales du projet
+
+### Règle 1 — Fiabilité
+
+Les statistiques officielles doivent provenir de sources identifiables.
+
+### Règle 2 — Traçabilité
+
+Chaque résultat doit pouvoir être relié à sa source.
+
+### Règle 3 — Transparence
+
+Une donnée officielle doit être clairement distinguée d'une interprétation générée par l'IA.
+
+### Règle 4 — Pas d'hallucination
+
+L'IA ne doit jamais inventer de chiffres.
+
+### Règle 5 — Reproductibilité
+
+Une analyse doit pouvoir être reproduite avec les mêmes données et paramètres.
+
+### Règle 6 — Intégrité
+
+Les données originales ne doivent jamais être modifiées directement.
+
+### Règle 7 — Extensibilité
+
+L'ajout d'une nouvelle source de données ne doit pas nécessiter une refonte de l'application.
+
+---
+
+# 20. MVP du Hackathon
+
+Compte tenu des **72 heures**, le MVP devra se concentrer sur les fonctionnalités ayant le plus d'impact.
+
+### Priorité absolue
+
+* [ ] Importation de données ANSD.
+* [ ] Pipeline de nettoyage.
+* [ ] Validation des données.
+* [ ] Dashboard interactif.
+* [ ] Graphiques dynamiques.
+* [ ] Carte du Sénégal.
+* [ ] Comparaison de territoires.
+* [ ] Assistant IA.
+* [ ] Sources et traçabilité.
+* [ ] Fiche territoriale.
+* [ ] Démonstration fonctionnelle.
+
+### À développer après le hackathon
+
+* API publique ;
+* SDMX ;
+* connexion automatique aux plateformes ANSD ;
+* PostgreSQL/PostGIS ;
+* prévisions ;
+* détection d'anomalies ;
+* comptes utilisateurs ;
+* tableaux de bord personnalisés ;
+* application mobile.
+
+---
+
+# 21. Tests et qualité logicielle
+
+Le projet devra intégrer :
+
+* tests unitaires ;
+* tests de validation des données ;
+* tests des calculs statistiques ;
+* tests d'intégration ;
+* tests des fonctionnalités IA.
+
+La structure minimale :
+
+```text
+tests/
+├── test_cleaning.py
+├── test_validation.py
+├── test_analysis.py
+├── test_visualization.py
+└── test_ai.py
+```
+
+---
+
+# 22. Performance
+
+L'application devra limiter les traitements inutiles.
+
+Utilisation notamment de :
+
+* `st.cache_data`
+* `st.cache_resource`
+* données prétraitées ;
+* format Parquet ;
+* chargement à la demande ;
+* pagination lorsque nécessaire.
+
+---
+
+# 23. Livrables
+
+### Livrables techniques
+
+* Application Streamlit fonctionnelle.
+* Code source Python.
+* Jeux de données utilisés.
+* Pipeline de traitement.
+* Tests.
+* Documentation technique.
+* Dockerfile.
+* `requirements.txt`.
+* README professionnel.
+
+### Livrables fonctionnels
+
+* Dashboard.
+* Data Explorer.
+* Carte interactive.
+* Comparateur territorial.
+* Assistant IA.
+* Fiche territoriale.
+* Générateur de rapport.
+
+### Livrables de présentation
+
+* Présentation du projet.
+* Démonstration.
+* Architecture technique.
+* Documentation utilisateur.
+* Pitch.
+
+---
+
+# 24. Impact attendu
+
+SunuData IA doit contribuer à :
+
+* démocratiser l'accès aux statistiques ;
+* renforcer la culture statistique ;
+* faciliter la compréhension des données ;
+* encourager l'Open Data ;
+* stimuler l'innovation numérique ;
+* aider les entreprises à exploiter les données ;
+* faciliter le travail des chercheurs ;
+* améliorer l'aide à la décision ;
+* contribuer au développement de l'écosystème Data/IA sénégalais.
+
+---
+
+# 25. Perspectives économiques
+
+À terme, SunuData peut évoluer vers une solution destinée aux :
+
+* entreprises ;
+* collectivités ;
+* organismes de recherche ;
+* ONG ;
+* institutions ;
+* incubateurs ;
+* startups.
+
+Le modèle économique pourrait reposer sur :
+
+**SunuData Free → SunuData Pro → SunuData Entreprise → Solutions personnalisées.**
+
+Les données statistiques publiques restent clairement attribuées à leurs sources ; la valeur commerciale porte sur les **services technologiques, analytiques et décisionnels** développés autour des données.
+
+---
+
+# 26. Critères de réussite
+
+Le projet sera considéré comme réussi si un utilisateur peut :
+
+> **choisir une donnée ANSD → la comprendre → la visualiser → la comparer → poser une question à l'IA → obtenir une analyse vérifiable → retrouver la source → générer un rapport.**
+
+---
+
+## 27. Positionnement final
+
+### **SunuData IA**
+
+**« Transformer les données du Sénégal en décisions éclairées. »**
+
+**Technologie principale : Python + Streamlit**
+
+**Positionnement :** plateforme professionnelle de **Data Intelligence**, combinant **Open Data + Data Science + Géospatial + IA + Visualisation + Aide à la décision**.
+
+L'objectif n'est donc pas de créer simplement un dashboard, mais de construire une **couche intelligente de valorisation des données statistiques de l'ANSD**.

@@ -1,0 +1,74 @@
+[project]
+name = "sunudata-ia"
+version = "1.0.0"
+description = "Plateforme intelligente de valorisation des donnees statistiques du Senegal"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "SunuData Team" },
+]
+keywords = ["senegal", "ansd", "statistics", "data-science", "streamlit", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+dependencies = [
+    "streamlit>=1.30",
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "plotly>=5.18",
+    "python-dotenv>=1.0",
+    "pyarrow>=14.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.12",
+]
+
+[project.urls]
+Repository = "https://github.com/sunudata-ia"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-v --tb=short"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 120
+src = ["."]
+exclude = [
+    ".venv",
+    ".git",
+    "__pycache__",
+    ".ipynb_checkpoints",
+    "build",
+    "dist",
+    "*.ipynb",
+]
+
+[tool.ruff.lint]
+select = ["E", "W", "F", "I", "N", "UP", "B", "SIM"]
+ignore = ["E501", "B008", "B017", "B905", "N802", "N803", "UP007", "W293"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["data_loader", "pipeline", "territory", "charts", "senegal_map", "assistant"]
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"

@@ -1,0 +1,13 @@
+.venv
+.git
+.env
+__pycache__
+*.pyc
+.ipynb_checkpoints
+*.ipynb
+.pytest_cache
+.ruff_cache
+tests
+*.png
+SETUP_GUIDE.txt
+test.py
